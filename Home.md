@@ -2,7 +2,7 @@
 
 ## html css
 ## python
-### python本体
+### <br>python本体
 * 辞書からキーだけを取り出す
 
 [https://www.javadrive.jp/python/dictionary/index8.html](https://www.javadrive.jp/python/dictionary/index8.html)
@@ -13,8 +13,33 @@
 ```python
 mylist = list(mydict.keys())
 ```
+<br>
 
-### ccxt
+* continueとbreakとpassの違い
+
+continue：1回スキップ　break：ループから抜ける　pass：何もしない<br>
+<br>
+
+* listの並び替え<br>
+
+sort():メソッド。元のリストを変更する。
+```python
+org_list.sort()
+```
+sorted()：関数。ソート後のリストを返す。
+```python
+sorted_list = sorted(org_list)
+```
+<br>
+
+* 辞書のvalueにオブジェクトも指定できる。
+
+```python
+exchange_name_and_inst_dict = {"binance":ccxt.binance(),"bybit":ccxt.bybit(),"zaif":ccxt.zaif()}
+```
+<br>
+
+### <br>ccxt
 * CCXT home (Github)
 
 [https://github.com/ccxt/ccxt/tree/master/wiki](https://github.com/ccxt/ccxt/tree/master/wiki)
