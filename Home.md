@@ -52,6 +52,21 @@ Master_dict_coin_symbol_keys = dict(zip(range(len(Master_dict_coin_symbol_keys))
 > {0: 'BTC/USDT', 1: 'ETH/USDT', 2: 'ETH/BTC'}
 > ```
 
+* エラー処理
+
+sys.exc_info()でも出せるが、基本的にはtry～except節で、
+
+```python
+try:
+　　#何らかの処理
+except NameError as e:
+    print('Name not defined!')
+    print(type(e)) # <class 'NameError'>
+    print(e) # name 'foo' is not defined
+```
+
+などとするべき
+
 ### <br>ccxt
 * CCXT home (Github)
 
