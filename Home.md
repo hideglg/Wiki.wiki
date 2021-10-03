@@ -39,6 +39,19 @@ exchange_name_and_inst_dict = {"binance":ccxt.binance(),"bybit":ccxt.bybit(),"za
 ```
 <br>
 
+* range()で、連番のリスト作成。zipで連番のリストと元のリストを合わせて、dictで辞書化。
+> ```python
+> ['BTC/USDT', 'ETH/USDT', 'ETH/BTC']
+> ```
+
+```python
+Master_dict_coin_symbol_keys = dict(zip(range(len(Master_dict_coin_symbol_keys)),Master_dict_coin_symbol_keys))
+```
+
+> ```python
+> {0: 'BTC/USDT', 1: 'ETH/USDT', 2: 'ETH/BTC'}
+> ```
+
 ### <br>ccxt
 * CCXT home (Github)
 
@@ -74,5 +87,17 @@ pprint(vars(exchange))
 >                                     'listenKey'],
 > ...
 > ```
-## wordpress
+
+* 取引所ごとに必要な引数を表示。
+
+```python
+print(exchange.requiredCredentials)
+```
+
+> ```python
+> {'apiKey': True, 'secret': True, 'uid': False, 'login': False, 'password': False, 'twofa': False, 'privateKey': False, 'walletAddress': False, 'token': False}
+> ```
+
+# Atom
+* Ctrl + shift + m で、markdownのプレビュー出せる。
 
