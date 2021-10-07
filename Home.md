@@ -90,10 +90,10 @@ except NameError as e:
 ### <br>ccxt
 * CCXT home (Github)
 
-[https://github.com/ccxt/ccxt/tree/master/wiki](https://github.com/ccxt/ccxt/tree/master/wiki)
+参考：https://github.com/ccxt/ccxt/tree/master/wiki
 * CCXT document
 
-[https://ccxt.readthedocs.io/en/latest/index.html](https://ccxt.readthedocs.io/en/latest/index.html)
+参考：https://ccxt.readthedocs.io/en/latest/index.html
 * 取引所インスタンスの作成
 ```python
 exchange = ccxt.binance()
