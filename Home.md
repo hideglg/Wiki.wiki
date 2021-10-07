@@ -11,6 +11,8 @@ $ git log --graph
 
 参考：https://qiita.com/kawasaki_dev/items/41afaafe477b877b5b73
 
+<br>
+
 
 * ブランチの削除
 
