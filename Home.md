@@ -91,6 +91,8 @@ except NameError as e:
 
 Python3.6からf文字列（f-strings、フォーマット文字列、フォーマット済み文字列リテラル）という仕組みが導入され、冗長だった文字列メソッドformat()をより簡単に書けるようになった。
 
+参考：https://note.nkmk.me/python-f-strings/
+
 ```python
 print('{} and {}'.format(a, b))
 
