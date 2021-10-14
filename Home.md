@@ -167,4 +167,6 @@ print(exchange.requiredCredentials)
 
 ## Atom
 * Ctrl + shift + m で、markdownのプレビュー出せる。
+* ショートカット一覧：https://command-lab.com/atom-edit-and-move/
+
 
