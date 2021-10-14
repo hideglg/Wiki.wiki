@@ -1,6 +1,6 @@
 [Markdown記法 チートシート](https://qiita.com/Qiita/items/c686397e4a0f4f11683d)
 
-### <br>python本体
+## <br>python本体
 * 辞書からキーだけを取り出す
 
 参考：https://www.javadrive.jp/python/dictionary/index8.html
@@ -87,7 +87,7 @@ print(f"{now:%H:%M}")
 print(f"{average_price:.2f})
 ```
 
-### <br>pandas
+## <br>pandas
 * マルチインデックスの要素抽出
 
 参考：https://own-search-and-study.xyz/2020/03/08/pandas-multiindex-master/#i-5
@@ -97,7 +97,7 @@ print(f"{average_price:.2f})
 
 
 
-### <br>ccxt
+## <br>ccxt
 * CCXT home (Github)
 
 参考：https://github.com/ccxt/ccxt/tree/master/wiki
