@@ -1,6 +1,5 @@
 [Markdown記法 チートシート](https://qiita.com/Qiita/items/c686397e4a0f4f11683d)
 
-## python
 ### <br>python本体
 * 辞書からキーだけを取り出す
 
@@ -143,9 +142,5 @@ print(exchange.requiredCredentials)
 > ```python
 > {'apiKey': True, 'secret': True, 'uid': False, 'login': False, 'password': False, 'twofa': False, 'privateKey': False, 'walletAddress': False, 'token': False}
 > ```
-
-## Atom
-* Ctrl + shift + m で、markdownのプレビュー出せる。
-* ショートカット一覧：https://command-lab.com/atom-edit-and-move/
 
 
