@@ -109,6 +109,15 @@ print(f"{now:%H:%M}")
 print(f"{average_price:.2f})
 ```
 
+### <br>pandas
+* マルチインデックスの要素抽出
+
+参考：https://own-search-and-study.xyz/2020/03/08/pandas-multiindex-master/#i-5
+
+
+
+
+
 
 ### <br>ccxt
 * CCXT home (Github)
