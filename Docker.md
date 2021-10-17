@@ -10,5 +10,5 @@ docker-compose up -d --build
 docker-compose exec python3 bash
 
 参考URL:
-<br>"dockerで簡易にpython3の環境を作ってみる "https://qiita.com/reflet/items/4b3f91661a54ec70a7dc
-<br>"Dockerのインストール&操作方法(CentOS7.3) "https://qiita.com/uhooi/items/f8c67a9e716a226e28cd
+<br>"dockerで簡易にpython3の環境を作ってみる  "https://qiita.com/reflet/items/4b3f91661a54ec70a7dc
+<br>"Dockerのインストール&操作方法(CentOS7.3)  "https://qiita.com/uhooi/items/f8c67a9e716a226e28cd
