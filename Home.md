@@ -104,6 +104,9 @@ print(f"{average_price:.2f})
 * matplotlibのちょうどいいフォーマット
 
 参考：https://messefor.hatenablog.com/entry/2017/02/11/191426
+参考：https://own-search-and-study.xyz/2016/08/03/pandas%E3%81%AEplot%E3%81%AE%E5%85%A8%E5%BC%95%E6%95%B0%E3%82%92%E4%BD%BF%E3%81%84%E3%81%93%E3%81%AA%E3%81%99/
+
+
 
 
 
