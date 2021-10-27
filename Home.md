@@ -14,6 +14,8 @@
 
 参考：https://www.javadrive.jp/python/dictionary/index8.html
 
+
+
 リストではなく、dict_keys 型の値として取得される。
 コンストラクタの引数とすることでリストとして取り出せる。
 
